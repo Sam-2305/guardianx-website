@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1020">
+    <title>Technology | GuardianX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .tech-hero {
+            padding: 165px 10% 85px;
+            background:
+                radial-gradient(circle at 80% 35%, #397bff35, transparent 40%),
+                linear-gradient(120deg, #0B1020, #142544);
+        }
+
+        .tech-hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            letter-spacing: -3px;
+            line-height: 1.1;
+            margin: 25px 0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #397BFF, #A68AFF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .tech-hero p:last-child {
+            max-width: 650px;
+            color: #AAB6CE;
+            line-height: 1.9;
+        }
+
+        .tech-section {
+            padding: 85px 10%;
+            background: #0B1020;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .tech-card {
+            padding: 30px;
+            border: 1px solid #34415C;
+            border-radius: 13px;
+            background: linear-gradient(145deg, #17243D, #101726);
+            transition: 0.3s;
+        }
+
+        .tech-card:hover {
+            transform: translateY(-6px);
+            border-color: #397BFF;
+            box-shadow: 0 12px 35px #397bff20;
+        }
+
+        .tech-number {
+            color: #729FFF;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .tech-card h3 {
+            font-size: 23px;
+            margin: 17px 0 12px;
+        }
+
+        .tech-card p {
+            color: #AAB6CE;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .workflow {
+            padding: 90px 10%;
+            background: linear-gradient(120deg, #142544, #17142D);
+        }
+
+        .workflow-list {
+            margin-top: 35px;
+            display: grid;
+            gap: 15px;
+        }
+
+        .workflow-item {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 22px;
+            border: 1px solid #56637C;
+            border-radius: 10px;
+            background: #111B30;
+        }
+
+        .step {
+            color: #80A9FF;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .workflow-item p {
+            color: #AAB6CE;
+            font-size: 13px;
+            margin-top: 6px;
+        }
+
+        @media(max-width: 700px) {
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tech-hero, .tech-section, .workflow {
+                padding-left: 7%;
+                padding-right: 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">GUARDIAN<span>X.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="technology.html">Technology</a>
+        </div>
+
+        <a href="index.html" class="nav-button">BACK HOME ↗</a>
+    </nav>
+
+    <section class="tech-hero">
+        <p class="eyebrow">02 / THE TECHNOLOGY</p>
+
+        <h1>
+            ENGINEERED<br>
+            <span class="gradient-text">TO PROTECT.</span>
+        </h1>
+
+        <p>
+            A combination of embedded intelligence,
+            motion sensing, location tracking and
+            emergency communication — designed to
+            explore a smarter approach to rider safety.
+        </p>
+    </section>
+
+    <section class="tech-section">
+        <p class="eyebrow">HARDWARE / GX ARCHITECTURE</p>
+        <h2>Inside GuardianX.</h2>
+
+        <div class="tech-grid">
+
+            <div class="tech-card">
+                <span class="tech-number">01 / PROCESSING</span>
+                <h3>ESP32-S3</h3>
+                <p>
+                    The central microcontroller responsible
+                    for processing sensor information,
+                    coordinating system operations and
+                    managing communication between modules.
+                </p>
+            </div>
+
+            <div class="tech-card">
+                <span class="tech-number">02 / MOTION SENSING</span>
+                <h3>Bosch BMI270</h3>
+                <p>
+                    A 6-axis inertial measurement unit
+                    that provides acceleration and
+                    angular velocity data for monitoring
+                    rider movement and potential falls.
+                </p>
+            </div>
+
+            <div class="tech-card">
+                <span class="tech-number">03 / LOCATION</span>
+                <h3>u-blox NEO-M8N</h3>
+                <p>
+                    A GPS module intended to provide
+                    location information for emergency
+                    reporting and rider position tracking.
+                </p>
+            </div>
+
+            <div class="tech-card">
+                <span class="tech-number">04 / CONNECTIVITY</span>
+                <h3>SIM7600 4G LTE</h3>
+                <p>
+                    A cellular communication module
+                    designed to support emergency
+                    notifications and location sharing
+                    through mobile networks.
+                </p>
+            </div>
+
+            <div class="tech-card">
+                <span class="tech-number">05 / INTELLIGENCE</span>
+                <h3>Sensor Fusion + TinyML</h3>
+                <p>
+                    Combines motion information and
+                    intelligent classification to help
+                    distinguish potential fall events
+                    from normal riding movements.
+                </p>
+            </div>
+
+            <div class="tech-card">
+                <span class="tech-number">06 / POWER</span>
+                <h3>Battery Management</h3>
+                <p>
+                    A 21700 Li-ion battery system with
+                    battery management and MAX17048
+                    fuel gauging to support power
+                    monitoring.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="workflow">
+
+        <p class="eyebrow">SYSTEM / OPERATION</p>
+        <h2>How the system works.</h2>
+
+        <div class="workflow-list">
+
+            <div class="workflow-item">
+                <span class="step">01</span>
+                <div>
+                    <h3>Motion Monitoring</h3>
+                    <p>BMI270 continuously provides movement data.</p>
+                </div>
+            </div>
+
+            <div class="workflow-item">
+                <span class="step">02</span>
+                <div>
+                    <h3>Intelligent Analysis</h3>
+                    <p>ESP32-S3 processes sensor information and the planned classification logic.</p>
+                </div>
+            </div>
+
+            <div class="workflow-item">
+                <span class="step">03</span>
+                <div>
+                    <h3>Location Identification</h3>
+                    <p>GPS provides the rider's geographical position.</p>
+                </div>
+            </div>
+
+            <div class="workflow-item">
+                <span class="step">04</span>
+                <div>
+                    <h3>Emergency Communication</h3>
+                    <p>The 4G module is designed to support emergency alerts and location sharing.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        GUARDIANX. © 2026
+        <span>RIDE SMARTER. ARRIVE SAFER.</span>
+    </footer>
+
+</body>
+</html>
