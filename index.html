@@ -9,24 +9,72 @@
     <title>GUARDIANX | Ride Beyond</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Responsive navigation */
+        .navbar {
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav-links {
+            display: flex !important;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .nav-links a.active {
+            color: #75A5FF;
+        }
+
+        @media(max-width: 700px) {
+            .navbar {
+                position: relative;
+                padding: 20px 5%;
+            }
+
+            .nav-links {
+                display: flex !important;
+                width: 100%;
+                order: 3;
+                gap: 15px;
+            }
+
+            .nav-button {
+                padding: 9px 12px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
+    <!-- MAIN NAVIGATION -->
     <nav class="navbar">
-        <a href="#" class="logo">GUARDIAN<span>X.</span></a>
+
+        <a href="index.html" class="logo">
+            GUARDIAN<span>X.</span>
+        </a>
 
         <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#technology">Technology</a>
-            <a href="#features">Features</a>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="technology.html">Technology</a>
+            <a href="features.html">Features</a>
+            <a href="dashboard.html">Dashboard</a>
         </div>
 
-        <a href="#about" class="nav-button">EXPLORE GX ↗</a>
+        <a href="about.html" class="nav-button">
+            EXPLORE GX ↗
+        </a>
+
     </nav>
 
+    <!-- HERO -->
     <main>
+
         <section class="hero">
+
             <div class="hero-content">
 
                 <p class="eyebrow">
@@ -46,54 +94,108 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#about" class="primary-button">
+
+                    <a href="about.html" class="primary-button">
                         DISCOVER GUARDIANX ↗
                     </a>
-                    <a href="#technology" class="secondary-button">
+
+                    <a href="technology.html" class="secondary-button">
                         EXPLORE TECHNOLOGY
                     </a>
+
                 </div>
 
-                <p class="hero-tag">GX / 001 — THE FUTURE OF RIDER SAFETY</p>
+                <p class="hero-tag">
+                    GX / 001 — THE FUTURE OF RIDER SAFETY
+                </p>
 
             </div>
+
         </section>
 
-        <section id="about" class="content-section">
+        <!-- PAGE PREVIEWS -->
+        <section class="content-section">
+
             <p class="eyebrow">01 / THE VISION</p>
+
             <h2>Protection that thinks ahead.</h2>
+
             <p>
-                GuardianX combines intelligent sensors,
-                embedded systems and emergency communication
-                to create a smarter motorcycle safety experience.
+                Discover how GuardianX explores the
+                future of intelligent motorcycle safety.
             </p>
+
+            <br>
+
+            <a href="about.html" class="primary-button">
+                EXPLORE ABOUT ↗
+            </a>
+
         </section>
 
-        <section id="technology" class="content-section">
+        <section class="content-section">
+
             <p class="eyebrow">02 / THE TECHNOLOGY</p>
+
             <h2>Intelligence in every layer.</h2>
+
             <p>
-                ESP32-S3. BMI270. GPS. 4G connectivity.
-                Sensor fusion and TinyML.
+                Explore embedded systems, motion sensors,
+                GPS, 4G communication and TinyML.
             </p>
+
+            <br>
+
+            <a href="technology.html" class="primary-button">
+                EXPLORE TECHNOLOGY ↗
+            </a>
+
         </section>
 
-        <section id="features" class="content-section">
+        <section class="content-section">
+
             <p class="eyebrow">03 / THE FEATURES</p>
+
             <h2>Built for the unexpected.</h2>
+
             <p>
-                Fall detection, emergency SOS,
-                location tracking and intelligent alerts.
+                Discover intelligent fall detection,
+                SOS, location tracking and emergency logging.
             </p>
+
+            <br>
+
+            <a href="features.html" class="primary-button">
+                EXPLORE FEATURES ↗
+            </a>
+
         </section>
+
+        <section class="content-section">
+
+            <p class="eyebrow">04 / COMMAND CENTER</p>
+
+            <h2>Experience GuardianX Live.</h2>
+
+            <p>
+                Explore our interactive safety monitoring
+                demonstration.
+            </p>
+
+            <br>
+
+            <a href="dashboard.html" class="primary-button">
+                OPEN DASHBOARD ↗
+            </a>
+
+        </section>
+
     </main>
 
     <footer>
         GUARDIANX. © 2026
         <span>RIDE SMARTER. ARRIVE SAFER.</span>
     </footer>
-
-    <script src="script.js"></script>
 
 </body>
 </html>
