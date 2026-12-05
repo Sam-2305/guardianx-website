@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1020">
+
+    <title>Features | GuardianX</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .feature-hero {
+            padding: 165px 10% 85px;
+            background:
+                radial-gradient(circle at 80% 40%, #7656c933, transparent 40%),
+                linear-gradient(120deg, #0B1020, #142544);
+        }
+
+        .feature-hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.1;
+            letter-spacing: -3px;
+            margin: 25px 0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #397BFF, #A68AFF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .feature-hero p:last-child {
+            color: #AAB6CE;
+            max-width: 650px;
+            line-height: 1.9;
+        }
+
+        .features-container {
+            padding: 85px 10%;
+            background: #0B1020;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            padding: 28px;
+            min-height: 240px;
+            border: 1px solid #34415C;
+            border-radius: 13px;
+            background: linear-gradient(145deg, #17243D, #101726);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-7px);
+            border-color: #397BFF;
+            box-shadow: 0 15px 35px #397bff20;
+        }
+
+        .feature-icon {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .feature-card span {
+            color: #80A9FF;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .feature-card h3 {
+            margin: 15px 0;
+            font-size: 21px;
+        }
+
+        .feature-card p {
+            color: #AAB6CE;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .safety-banner {
+            padding: 80px 10%;
+            background: linear-gradient(110deg, #142544, #211A40);
+            text-align: center;
+        }
+
+        .safety-banner h2 {
+            font-size: clamp(30px, 5vw, 48px);
+            margin: 20px 0;
+        }
+
+        .safety-banner p {
+            color: #B7C1D5;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        @media(max-width: 850px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 550px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-hero,
+            .features-container,
+            .safety-banner {
+                padding-left: 7%;
+                padding-right: 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">GUARDIAN<span>X.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="technology.html">Technology</a>
+            <a href="features.html">Features</a>
+        </div>
+
+        <a href="index.html" class="nav-button">BACK HOME ↗</a>
+    </nav>
+
+    <section class="feature-hero">
+
+        <p class="eyebrow">03 / INTELLIGENT CAPABILITIES</p>
+
+        <h1>
+            BUILT FOR<br>
+            <span class="gradient-text">THE UNEXPECTED.</span>
+        </h1>
+
+        <p>
+            From intelligent motion monitoring to
+            emergency communication, GuardianX explores
+            how technology can support motorcycle rider safety.
+        </p>
+
+    </section>
+
+    <section class="features-container">
+
+        <p class="eyebrow">GX / SYSTEM FEATURES</p>
+        <h2>One jacket. Multiple layers of intelligence.</h2>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">◈</div>
+                <span>01 / DETECTION</span>
+                <h3>Intelligent Fall Detection</h3>
+                <p>
+                    Uses motion data and planned classification
+                    logic to identify potential motorcycle
+                    accident events.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⌖</div>
+                <span>02 / LOCATION</span>
+                <h3>GPS Tracking</h3>
+                <p>
+                    GPS-based location information designed
+                    to help identify the rider's position
+                    during an emergency.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">!</div>
+                <span>03 / EMERGENCY</span>
+                <h3>Manual SOS</h3>
+                <p>
+                    A dedicated SOS button allows the rider
+                    to initiate an emergency alert manually.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⌁</div>
+                <span>04 / CONNECTIVITY</span>
+                <h3>Emergency Communication</h3>
+                <p>
+                    Cellular connectivity designed to
+                    support emergency notifications
+                    and location sharing.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◉</div>
+                <span>05 / SAFETY</span>
+                <h3>Helmet Strap Detection</h3>
+                <p>
+                    A Hall-effect sensor monitors the
+                    helmet strap connection as an
+                    additional safety feature.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">▤</div>
+                <span>06 / RECORDING</span>
+                <h3>Digital Black Box</h3>
+                <p>
+                    A microSD-based event log is designed
+                    to store relevant event information,
+                    timestamps and location data.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⌁</div>
+                <span>07 / INTELLIGENCE</span>
+                <h3>Sensor Fusion</h3>
+                <p>
+                    Combines multiple sensor inputs to
+                    improve the reliability of potential
+                    fall-event classification.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">▣</div>
+                <span>08 / POWER</span>
+                <h3>Battery Monitoring</h3>
+                <p>
+                    Battery monitoring through a dedicated
+                    fuel gauge helps track the system's
+                    remaining power.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✦</div>
+                <span>09 / FUTURE VISION</span>
+                <h3>Smart Helmet Integration</h3>
+                <p>
+                    A future extension exploring communication
+                    between the smart helmet and jacket.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="safety-banner">
+
+        <p class="eyebrow">THE GUARDIANX APPROACH</p>
+
+        <h2>
+            TECHNOLOGY THAT<br>
+            <span class="gradient-text">LOOKS OUT FOR YOU.</span>
+        </h2>
+
+        <p>
+            GuardianX brings together sensing,
+            intelligence and communication in
+            one wearable safety concept.
+        </p>
+
+    </section>
+
+    <footer>
+        GUARDIANX. © 2026
+        <span>RIDE SMARTER. ARRIVE SAFER.</span>
+    </footer>
+
+</body>
+</html>
